@@ -2,7 +2,7 @@
 
 # Aqtify — PQ-SMAP
 
-### Post-Quantum Secure Media Authentication Protocol
+### Post-Quantum Secure Media Authentication Protocol 
 
 Cryptographically sign, watermark, and verify the authenticity of images, audio, and video using NIST-standardized post-quantum cryptography.
 
