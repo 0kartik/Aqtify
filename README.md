@@ -11,7 +11,7 @@ Cryptographically sign, watermark, and verify the authenticity of images, audio,
 [![React](https://img.shields.io/badge/React_19-Frontend-61DAFB?logo=react&logoColor=black)](#)
 [![ML-DSA-65](https://img.shields.io/badge/ML--DSA--65-FIPS_204-6E40C9)](#)
 [![License](https://img.shields.io/badge/status-prototype-orange)](#)
-
+ 
 </div>
 ---
 
